@@ -63,7 +63,7 @@ def extract_text_from_pdf(file: UploadFile) -> str:
         raise ValueError(f"No se pudo extraer texto del PDF: {str(e)}")
 
 def ask_gemini_structured(text: str) -> DocumentoExtraido:
-    model = genai.GenerativeModel('gemini-1.5-flash')
+    model = genai.GenerativeModel('gemini-2.0-flash')
     
     prompt = f"""
     Analiza el siguiente texto extraído de un documento y extrae la información requerida.
